@@ -38,11 +38,11 @@ Aşağıdaki 5 alanı kendi görsellerinizle (`assets/` klasörüne ekleyerek) d
 
 | # | Görsel | Açıklama |
 | :---: | :---: | :--- |
-| 1 | `<img src="assets/01-kilit-ekrani.png" width="360" alt="Kilitli ekran">` | **Kilitli Ekran:** Açılışta ekranı kilitleyen karşılama görünümü |
-| 2 | `<img src="assets/02-login-istatistik.png" width="360" alt="Yönetici girişi ve istatistik">` | **Giriş & İstatistik:** `Ctrl+Shift+Q` login ve saniye bazlı çalışma ekranı |
-| 3 | `<img src="assets/03-kurulum-menusu.png" width="360" alt="Kurulum menüsü">` | **Kurulum Menüsü:** Animasyon, URL, çubuk ve tarayıcı izin ayarları |
-| 4 | `<img src="assets/04-sistem-kilitleri.png" width="360" alt="Sistem kilitleri">` | **Sistem Menüsü:** Otomatik başlatma, kısayol ve maksimum kilit |
-| 5 | `<img src="assets/05-kiosk-calisma.png" width="360" alt="Aktif kiosk ekranı">` | **Canlı Kiosk:** Hedef sitenin kilitli modda çalışma anı |
+| 1 | <img src="assets/01-kilit-ekrani.png" width="360" alt="Kilitli ekran"> | **Kilitli Ekran:** Açılışta ekranı kilitleyen karşılama görünümü |
+| 2 | <img src="assets/02-login-istatistik.png" width="360" alt="Yönetici girişi ve istatistik"> | **Giriş & İstatistik:** `Ctrl+Shift+Q` login ve saniye bazlı çalışma ekranı |
+| 3 | <img src="assets/03-kurulum-menusu.png" width="360" alt="Kurulum menüsü"> | **Kurulum Menüsü:** Animasyon, URL, çubuk ve tarayıcı izin ayarları |
+| 4 | `<img src="assets/04-sistem-kilitleri.png" width="360" alt="Sistem kilitleri"> | **Sistem Menüsü:** Otomatik başlatma, kısayol ve maksimum kilit |
+| 5 | <img src="assets/05-kiosk-calisma.png" width="360" alt="Aktif kiosk ekranı"> | **Canlı Kiosk:** Hedef sitenin kilitli modda çalışma anı |
 
 ---
 
