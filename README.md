@@ -2,11 +2,18 @@
 
 # Wexe KioskDesk
 
-**Ekranı tavizsiz kilitleyen, web sistemlerini tek amaca odaklayan kurumsal Windows kiosk başlatıcısı.**
+### Ekranı tavizsiz kilitleyen, web sistemlerini tek amaca odaklayan Windows kiosk başlatıcısı
 
-*Maksimum kilit aktifken kullanıcıya bilgisayarı kapatmak haricinde çıkış bırakmayan; şifreli yönetimi, canlı istatistik ekranı ve sistem seviyesi kilitleriyle sahaya hazır bir çözüm.*
+Maksimum kilit aktifken kullanıcıya bilgisayarı kapatmak dışında çıkış bırakmayan; **`Ctrl+Shift+Q`** şifreli yönetimi, **saniye bazlı çalışma istatistiği** ve **sistem seviyesi kilitleriyle** sahaya hazır bir çözüm.
 
-[Akış](#çalışma-akışı) • [Ekran Görüntüleri](#ekran-görüntüleri) • [Kurulum Menüsü](#kurulum-menüsü) • [Sistem Kilitleri](#sistem-kilitleri)
+<p>
+  <img src="https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge" alt="Windows">
+  <img src="https://img.shields.io/badge/Security-scrypt%20%2B%20Salt-1D4ED8?style=for-the-badge" alt="Security">
+  <img src="https://img.shields.io/badge/Mode-Maximum%20Kiosk%20Lock-0F172A?style=for-the-badge" alt="Kiosk Lock">
+  <img src="https://img.shields.io/badge/Author-%40EminKY-334155?style=for-the-badge" alt="Author">
+</p>
+
+[Vitrin](#ekran-vitrinleri) • [Akış](#çalışma-akışı) • [Kurulum Menüsü](#kurulum-menüsü) • [Sistem Kilitleri](#sistem-kilitleri)
 
 </div>
 
@@ -14,55 +21,49 @@
 
 ## Neden Wexe KioskDesk?
 
-Standart tarayıcı tam ekran modları meraklı bir kullanıcının önünde saniyeler içinde düşer. **Wexe KioskDesk**, sıradan bir pencere açmak yerine terminali gerçekten **tek görevli bir cihaza** dönüştürmek için kurgulandı:
+Standart tarayıcı tam ekranları meraklı bir kullanıcının elinde saniyeler içinde düşer. **Wexe KioskDesk**, ekranı gerçekten **tek görevli bir terminale** çevirir:
 
 - **Gerçek Kilit Disiplini:** Maksimum kilit devredeyken kaçış yok; bilgisayarı kapatmak dışında müdahale alanı kalmaz.
-- **Kontrollü Yönetici Erişimi:** `Ctrl+Shift+Q` ile açılan şifre ekranı sayesinde yetkisiz kişiler ayarlara dokunamaz.
-- **Şeffaf Çalışma Takibi:** Doğru şifreden sonra sistemin **kaç saniye çalıştığını** gösteren istatistik ekranı anında karşınıza gelir.
-- **Esnek Ama Sıkı:** Hedef URL, bekleme animasyonu, çubuklar ve tarayıcı izinleri tek panelden yönetilir.
+- **Şifreli Müdahale:** `Ctrl+Shift+Q` ile açılan yönetici girişi sayesinde yetkisiz kimse ayarlara dokunamaz.
+- **Canlı İstatistik Ekranı:** Doğru şifre sonrası sistemin **kaç saniye çalıştığını** net şekilde görürsünüz.
+- **Tek Yerden Yönetim:** Bekleme animasyonu, hedef URL, çubuklar ve tarayıcı izinleri kurulum ekranından ayarlanır.
+
+---
+
+## Ekran Vitrinleri
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/01-kilit-ekrani.png" alt="Kilitli ekran" style="border-radius: 8px;"><br>
+      <sub><b>01 · Kilitli Ekran</b> — Açılışta ekranı kilitleyen karşılama görünümü</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/02-login-istatistik.png" alt="Yönetici girişi ve istatistik" style="border-radius: 8px;"><br>
+      <sub><b>02 · Giriş & İstatistik</b> — <code>Ctrl+Shift+Q</code> login ve saniye bazlı çalışma ekranı</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/03-kurulum-menusu.png" alt="Kurulum menüsü" style="border-radius: 8px;"><br>
+      <sub><b>03 · Kurulum Menüsü</b> — Animasyon, URL, çubuk ve tarayıcı izinleri</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/04-sistem-kilitleri.png" alt="Sistem kilitleri" style="border-radius: 8px;"><br>
+      <sub><b>04 · Sistem Kilitleri</b> — Otomatik başlatma, kısayol ve maksimum kilit</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="assets/05-kiosk-calisma.png" alt="Aktif kiosk ekranı" style="max-width: 760px; width: 100%; border-radius: 8px;"><br>
+      <sub><b>05 · Canlı Kiosk</b> — Hedef sitenin kilitli modda çalışma anı</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Çalışma Akışı
 
-1. **Kilitli Karşılama:** Uygulama açılır açılmaz ekranı kilitler ve tanımlı bekleme/sunum ekranını sunar.
-2. **Gizli Yönetici Girişi (`Ctrl+Shift+Q`):** Kısayol ile yönetici login penceresi açılır.
-3. **İstatistik Ekranı:** Şifre doğrulandığında çalışma süresi (saniye bazlı) ve oturum istatistikleri görüntülenir.
-4. **Kurulum & Sistem Yönetimi:** Panelden **Kurulum** ve **Sistem** menülerine geçilerek tüm davranış anlık güncellenir.
-
----
-
-## Ekran Görüntüleri
-
-Aşağıdaki 5 alanı kendi görsellerinizle (`assets/` klasörüne ekleyerek) doldurabilirsiniz:
-
-| # | Görsel | Açıklama |
-| :---: | :---: | :--- |
-| 1 | <img src="assets/01-kilit-ekrani.png" width="360" alt="Kilitli ekran"> | **Kilitli Ekran:** Açılışta ekranı kilitleyen karşılama görünümü |
-| 2 | <img src="assets/02-login-istatistik.png" width="360" alt="Yönetici girişi ve istatistik"> | **Giriş & İstatistik:** `Ctrl+Shift+Q` login ve saniye bazlı çalışma ekranı |
-| 3 | <img src="assets/03-kurulum-menusu.png" width="360" alt="Kurulum menüsü"> | **Kurulum Menüsü:** Animasyon, URL, çubuk ve tarayıcı izin ayarları |
-| 4 | `<img src="assets/04-sistem-kilitleri.png" width="360" alt="Sistem kilitleri"> | **Sistem Menüsü:** Otomatik başlatma, kısayol ve maksimum kilit |
-| 5 | <img src="assets/05-kiosk-calisma.png" width="360" alt="Aktif kiosk ekranı"> | **Canlı Kiosk:** Hedef sitenin kilitli modda çalışma anı |
-
----
-
-## Kurulum Menüsü
-
-- **Bekleme Animasyonu:** Tercih edilen animasyon ve görünüm seçenekleri
-- **Hedef Site:** Kiosk üzerinde çalışacak URL adresi
-- **Arayüz Çubukları:** Üst çubuk göster/kapat, adres çubuğu göster/kapat
-- **Pencere & Tam Ekran Kilit:** Tam ekran modu ve çıkılamaz hale getiren kiosk kilidi
-- **Tarayıcı İzinleri:** Sağ tık menüsü engeli, dosya indirme kontrolü, `F12` kapatma
-
-## Sistem Kilitleri
-
-- **Otomatik Başlat:** Windows açılışında KioskDesk'i otomatik başlatma
-- **Otomatik Siteyi Başlat:** Açılışta tanımlı web sitesini doğrudan devreye alma
-- **Kısayol & Çıkış Engelleri:** `Alt+Tab` kilidi, Windows tuşu kilidi ve **maksimum kilit**
-- **Uyku Koruması:** Windows'un uyku moduna girmesini engelleme
-
----
-
-## Geliştirici
-
-**Muhammed Emin Kaya** ([@EminKY](https://github.com/EminKY)) — *Wexe KioskDesk Tanıtım & Dokümantasyon*
+```text
+[Kilitli Ekran] ──(Ctrl+Shift+Q)──▶ [Yönetici Login] ──(Doğru Şifre)──▶ [İstatistik (sn)] ──▶ [Kurulum & Sistem]
