@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Wexe KioskDesk" width="100%">
+<img src="assets/hero-kurumsal.svg" alt="Wexe KioskDesk" width="100%">
 
 <br><br>
 
