@@ -1,70 +1,91 @@
 <div align="center">
 
-<!-- Animasyonlu SVG Hero Banner -->
-<svg width="100%" height="205" viewBox="0 0 960 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wexe KioskDesk">
-  <defs>
-    <linearGradient id="wexeHero" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060913"/>
-      <stop offset="52%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1d4ed8"/>
-    </linearGradient>
-    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="9" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
-    </filter>
-  </defs>
-  <rect width="960" height="205" rx="18" fill="url(#wexeHero)"/>
-  <circle cx="140" cy="48" r="88" fill="#3b82f6" opacity="0.16">
-    <animate attributeName="r" values="72;108;72" dur="5.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="845" cy="162" r="96" fill="#60a5fa" opacity="0.14">
-    <animate attributeName="cx" values="845;785;845" dur="6.8s" repeatCount="indefinite"/>
-  </circle>
-  <rect x="26" y="24" width="908" height="157" rx="14" fill="none" stroke="#93c5fd" stroke-opacity="0.25" stroke-width="1.4"/>
-  <text x="480" y="88" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="1.5" filter="url(#neonGlow)">
-    WEXE KIOSKDESK
-  </text>
-  <text x="480" y="124" text-anchor="middle" fill="#dbeafe" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
-    Tavizsiz Ekran Kilidi • Ctrl+Shift+Q Kontrol • Saniye Bazlı Telemetri • Çıkışsız Kiosk Zırhı
-  </text>
-  <text x="480" y="150" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, Arial, sans-serif" font-size="13">
-    Mağaza, kafe, depo ve kurumsal terminaller için geliştirilmiş özel Windows başlatıcı
-  </text>
-  <rect x="310" y="163" width="340" height="3.5" rx="2" fill="#60a5fa" opacity="0.8">
-    <animate attributeName="width" values="110;340;110" dur="3.8s" repeatCount="indefinite"/>
-    <animate attributeName="x" values="425;310;425" dur="3.8s" repeatCount="indefinite"/>
-  </rect>
-</svg>
+<img src="assets/hero.svg" alt="Wexe KioskDesk" width="100%">
 
-<br>
+<br><br>
 
-<p>
-  <img src="https://img.shields.io/badge/Lock-Zero%20Escape-0F172A?style=for-the-badge" alt="Zero Escape">
-  <img src="https://img.shields.io/badge/Admin-Ctrl%2BShift%2BQ-1D4ED8?style=for-the-badge" alt="Admin Shortcut">
-  <img src="https://img.shields.io/badge/Telemetry-Seconds%20Counter-0F172A?style=for-the-badge" alt="Telemetry">
-  <img src="https://img.shields.io/badge/Security-scrypt%20%2B%20Salt-1E3A8A?style=for-the-badge" alt="Security">
-  <img src="https://img.shields.io/badge/Developer-%40EminKY-334155?style=for-the-badge" alt="Developer">
-</p>
+<img src="https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge" alt="Windows">
+<img src="https://img.shields.io/badge/Lock-Maximum%20Kiosk-1D4ED8?style=for-the-badge" alt="Maximum Kiosk">
+<img src="https://img.shields.io/badge/Admin-Ctrl%2BShift%2BQ-0F172A?style=for-the-badge" alt="Ctrl+Shift+Q">
+<img src="https://img.shields.io/badge/Security-scrypt%20%2B%20Salt-1E3A8A?style=for-the-badge" alt="scrypt + Salt">
+<img src="https://img.shields.io/badge/Developer-%40EminKY-334155?style=for-the-badge" alt="EminKY">
 
-<a href="#ekran-vitrinleri"><b>Ekran Vitrini</b></a> •
-<a href="#neden-rakipsiz"><b>Neden Rakipsiz?</b></a> •
-<a href="#çalışma-akışı"><b>Çalışma Akışı</b></a> •
-<a href="#kurulum-menüsü"><b>Kurulum Menüsü</b></a> •
-<a href="#sistem-kilitleri"><b>Sistem Kilitleri</b></a> •
-<a href="#karsilastirma"><b>Karşılaştırma</b></a>
+### Sıradan bir bilgisayarı, işine odaklanan zırhlı bir terminale dönüştürün.
+
+[**Neden Wexe?**](#neden-wexe) • [**Özellikler**](#özellikler) • [**Ekranlar**](#ekran-vitrini) • [**Akış**](#çalışma-akışı) • [**Karşılaştırma**](#karşılaştırma) • [**SSS**](#sss)
 
 </div>
 
 ---
 
-## Neden Rakipsiz?
+## Neden Wexe?
 
-Piyasada "kiosk" diye satılan çoğu çözüm, aslında **F11 basılmış bir tarayıcı sekmesinden** ibarettir. İki kısayol, bir sağ tık, ufak bir merak… ve sistem çöker. **Wexe KioskDesk** ise cihazı gerçekten **tek amaçlı, zırhlı bir terminale** çevirir:
+Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede kurcalanan ayarlar… Ortak kullanılan bir cihazda **merak** en büyük arıza sebebidir.
 
-- **Çıkış Yok, Kaçış Yok:** Maksimum kilit aktifken kullanıcı için **bilgisayarı kapatmak haricinde hiçbir çare kalmaz**. Masaüstüne düşme, pencere kaçırma, görev çubuğuna sızma defteri kapanır.
-- **Gizli ve Şifreli Yönetim (`Ctrl+Shift+Q`):** Kısayol ile açılan yönetici girişi, yetkisiz elleri sistemden tamamen uzak tutar.
-- **Saniye Saniye İstatistik Ekranı:** Doğru şifre girildiğinde sistemin **kaç saniye çalıştığını** net şekilde ortaya koyan istatistik ekranı gelir.
-- **Sıfır Dağınıklık, Tam Hakimiyet:** Bekleme animasyonu, çalışacağı link, üst/adres çubuğu, tam ekran kilidi, sağ tık/indirme/`F12` engelleri ve uyku koruması tek çatıda toplanır.
+**Wexe KioskDesk** bu sorunu kökünden ele alır. F11 ile büyütülmüş bir tarayıcı sekmesiyle yetinmez: ekranı kilitler, kaçış yollarını kapatır ve cihazı **yalnızca sizin belirlediğiniz işe** adar.
+
+> [!TIP]
+> **Kurun, kilitleyin, işinize dönün.** Personel yalnızca görmesi gerekeni görür, yönetim tek kısayolla sizde kalır.
+
+---
+
+## Özellikler
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🔒 Maksimum Kilit</h3>
+      <code>Alt+Tab</code> ve <code>Win</code> tuşu kilitlenir. Kullanıcı hedef ekranda kalır.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🔑 Gizli Yönetim</h3>
+      <code>Ctrl+Shift+Q</code> ile açılan, şifre korumalı yönetici kapısı.
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>⏱️ Canlı İstatistik</h3>
+      Sistemin kaç saniyedir çalıştığını giriş sonrasında net olarak görün.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>🌐 Hedef Link</h3>
+      Web tabanlı kasa, stok veya sipariş sisteminizi doğrudan açın.
+    </td>
+    <td align="center" valign="top">
+      <h3>🛡️ Tarayıcı Kalkanı</h3>
+      Sağ tık, indirme ve <code>F12</code> engelleriyle kurcalamaya kapalı deneyim.
+    </td>
+    <td align="center" valign="top">
+      <h3>⚡ Kesintisiz Çalışma</h3>
+      Otomatik başlatma ve uyku engeli sayesinde terminal hep hazır.
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <h3>🎬 Bekleme Animasyonu</h3>
+      Boş ekran yerine şık bir karşılama sahnesi.
+    </td>
+    <td align="center" valign="top">
+      <h3>🧭 Adres Çubuğu</h3>
+      Üst ve adres çubuğunu ihtiyacınıza göre ayarlayın.
+    </td>
+    <td align="center" valign="top">
+      <h3>🧂 scrypt + Salt</h3>
+      Şifre düz metin yerine güçlü türetme yöntemiyle korunur.
+    </td>
+  </tr>
+</table>
+
+---
+
+## Nerede Parlar?
+
+| Alan | Wexe ile |
+|:--|:--|
+| 🛍️ **Mağaza** | Kasa ve katalog ekranı satışa odaklı kalır |
+| ☕ **Kafe** | Sipariş terminali kurcalanmaya karşı korunur |
+| 📦 **Depo** | Stok paneli vardiya boyunca açık durur |
+| 🏢 **Kurumsal** | Ziyaretçi ve personel terminalleri tek amaca hizmet eder |
 
 ---
 
@@ -74,32 +95,32 @@ Piyasada "kiosk" diye satılan çoğu çözüm, aslında **F11 basılmış bir t
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="assets/01-kilit-ekrani.png" alt="Kilitli ekran" width="100%"><br><br>
-      <b>01 · Kilitli Karşılama Ekranı</b><br>
-      <sub>Açılışta ekranı anında kilitleyen, kurumsal kimliğe yakışan karşılama sahnesi</sub>
+      <b>01 · Kilitli Karşılama</b><br>
+      <sub>Açılışta ekranı kilitleyen kurumsal sahne</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/02-login-istatistik.png" alt="Yönetici girişi ve istatistik ekranı" width="100%"><br><br>
-      <b>02 · Ctrl+Shift+Q Giriş & İstatistik</b><br>
-      <sub>Şifre doğrulamasından sonra çalışma süresini saniye bazlı sunan kontrol ekranı</sub>
+      <img src="assets/02-login-istatistik.png" alt="Giriş ve istatistik" width="100%"><br><br>
+      <b>02 · Giriş & İstatistik</b><br>
+      <sub>Şifre sonrası saniye bazlı çalışma süresi</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <img src="assets/03-kurulum-menusu.png" alt="Kurulum menüsü" width="100%"><br><br>
       <b>03 · Kurulum Menüsü</b><br>
-      <sub>Bekleme animasyonu, hedef link, üst/adres çubuğu ve tarayıcı izinleri</sub>
+      <sub>Animasyon, hedef link, çubuklar ve tarayıcı izinleri</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="assets/04-sistem-kilitleri.png" alt="Sistem kilitleri" width="100%"><br><br>
-      <b>04 · Sistem & Maksimum Kilit</b><br>
-      <sub>Otomatik başlatma, Alt+Tab / Win tuşu kilidi ve uyku modu engeli</sub>
+      <b>04 · Sistem Kilitleri</b><br>
+      <sub>Otomatik başlatma, tuş kilitleri ve uyku engeli</sub>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
-      <img src="assets/05-kiosk-calisma.png" alt="Canlı kiosk ekranı" width="100%"><br><br>
-      <b>05 · Canlı Kiosk Çalışma Anı</b><br>
-      <sub>Hedef web sisteminin kilitli, izole ve kesintisiz terminal modunda çalışması</sub>
+    <td colspan="2" align="center">
+      <img src="assets/05-kiosk-calisma.png" alt="Canlı kiosk" width="100%"><br><br>
+      <b>05 · Sahada Wexe</b><br>
+      <sub>Hedef web sistemi, izole terminal modunda</sub>
     </td>
   </tr>
 </table>
@@ -110,8 +131,59 @@ Piyasada "kiosk" diye satılan çoğu çözüm, aslında **F11 basılmış bir t
 
 ```mermaid
 flowchart LR
-    A["Kilitli Ekran"] -->|"Ctrl + Shift + Q"| B["Yönetici Login"]
-    B -->|"Doğru Şifre"| C["İstatistik Ekranı (sn)"]
-    C --> D["Kurulum Menüsü"]
-    C --> E["Sistem Kilitleri"]
-    D & E -->|"Uygula & Kilitle"| F["Çıkışsız Kiosk Oturumu"]
+    A["🔒 Kilitli Ekran"] -->|"Ctrl + Shift + Q"| B["🔑 Yönetici Girişi"]
+    B -->|"Doğru Şifre"| C["⏱️ İstatistik Ekranı"]
+    C --> D["⚙️ Kurulum Menüsü"]
+    C --> E["🛡️ Sistem Kilitleri"]
+    D & E -->|"Uygula & Kilitle"| F["🚀 Kiosk Oturumu"]
+    classDef wexe fill:#0f172a,stroke:#60a5fa,color:#ffffff
+    class A,B,C,D,E,F wexe
+```
+
+### 4 Adımda Hazır
+
+1. `Ctrl+Shift+Q` ile yönetici girişini açın.
+2. Kurulum menüsünden hedef linkinizi ve görünümü ayarlayın.
+3. Sistem kilitlerini seçin.
+4. **Uygula & Kilitle** deyin. Terminal göreve hazır.
+
+---
+
+## Karşılaştırma
+
+| Yetenek | F11 tam ekran tarayıcı | **Wexe KioskDesk** |
+|:--|:--:|:--:|
+| Tam ekran görünüm | ✅ | ✅ |
+| `Alt+Tab` / `Win` tuşu kilidi | ❌ | ✅ |
+| Şifreli yönetici paneli | ❌ | ✅ |
+| Sağ tık / indirme / `F12` engeli | ❌ | ✅ |
+| Uyku modu engeli | ❌ | ✅ |
+| Çalışma süresi istatistiği | ❌ | ✅ |
+
+---
+
+## SSS
+
+<details>
+<summary><b>Yönetici paneline nasıl ulaşırım?</b></summary>
+<br>
+<code>Ctrl+Shift+Q</code> tuşlarına basın ve yönetici şifrenizi girin.
+</details>
+
+<details>
+<summary><b>Ctrl+Alt+Del de engelleniyor mu?</b></summary>
+<br>
+Windows bu kombinasyonu güvenlik gereği sıradan uygulamalara bırakmaz. Tam koruma için kiosk kullanıcısını yönetici yetkisi olmayan bir hesapla açın ve Windows ilkeleriyle gerekli kısıtlamaları uygulayın.
+</details>
+
+---
+
+<div align="center">
+
+### Ekranınız işinize çalışsın.
+
+**Wexe KioskDesk** · [@EminKY](https://github.com/EminKY) tarafından geliştirildi
+
+⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın!
+
+</div>
