@@ -4,11 +4,11 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge" alt="Windows">
-<img src="https://img.shields.io/badge/Lock-Maximum%20Kiosk-1D4ED8?style=for-the-badge" alt="Maximum Kiosk">
-<img src="https://img.shields.io/badge/Admin-Ctrl%2BShift%2BQ-0F172A?style=for-the-badge" alt="Ctrl+Shift+Q">
-<img src="https://img.shields.io/badge/Security-scrypt%20%2B%20Salt-1E3A8A?style=for-the-badge" alt="scrypt + Salt">
-<img src="https://img.shields.io/badge/Developer-%40EminKY-334155?style=for-the-badge" alt="EminKY">
+<img src="https://img.shields.io/badge/Platform-Windows-0F172A?style=flat-square" alt="Windows">
+<img src="https://img.shields.io/badge/Lock-Maximum%20Kiosk-1D4ED8?style=flat-square" alt="Maximum Kiosk">
+<img src="https://img.shields.io/badge/Admin-Ctrl%2BShift%2BQ-0F172A?style=flat-square" alt="Ctrl+Shift+Q">
+<img src="https://img.shields.io/badge/Security-scrypt%20%2B%20Salt-1E3A8A?style=flat-square" alt="scrypt + Salt">
+<img src="https://img.shields.io/badge/Developer-%40EminKY-334155?style=flat-square" alt="EminKY">
 
 ### Sıradan bir bilgisayarı, işine odaklanan zırhlı bir terminale dönüştürün.
 
@@ -24,7 +24,6 @@ Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede k
 
 **Wexe KioskDesk** bu sorunu kökünden ele alır. F11 ile büyütülmüş bir tarayıcı sekmesiyle yetinmez: ekranı kilitler, kaçış yollarını kapatır ve cihazı **yalnızca sizin belirlediğiniz işe** adar.
 
-> [!TIP]
 > **Kurun, kilitleyin, işinize dönün.** Personel yalnızca görmesi gerekeni görür, yönetim tek kısayolla sizde kalır.
 
 ---
@@ -34,43 +33,43 @@ Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede k
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <h3>🔒 Maksimum Kilit</h3>
-      <code>Alt+Tab</code> ve <code>Win</code> tuşu kilitlenir. Kullanıcı hedef ekranda kalır.
+      <h3>Maksimum Kilit</h3>
+      <code>Ctrl+Alt+Del</code>, <code>Alt+Tab</code> ve <code>Win</code> tuşu engellenir. Kullanıcı hedef ekranda kalır.
     </td>
     <td width="33%" align="center" valign="top">
-      <h3>🔑 Gizli Yönetim</h3>
+      <h3>Gizli Yönetim</h3>
       <code>Ctrl+Shift+Q</code> ile açılan, şifre korumalı yönetici kapısı.
     </td>
     <td width="33%" align="center" valign="top">
-      <h3>⏱️ Canlı İstatistik</h3>
+      <h3>Canlı İstatistik</h3>
       Sistemin kaç saniyedir çalıştığını giriş sonrasında net olarak görün.
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <h3>🌐 Hedef Link</h3>
+      <h3>Hedef Link</h3>
       Web tabanlı kasa, stok veya sipariş sisteminizi doğrudan açın.
     </td>
     <td align="center" valign="top">
-      <h3>🛡️ Tarayıcı Kalkanı</h3>
+      <h3>Tarayıcı Kalkanı</h3>
       Sağ tık, indirme ve <code>F12</code> engelleriyle kurcalamaya kapalı deneyim.
     </td>
     <td align="center" valign="top">
-      <h3>⚡ Kesintisiz Çalışma</h3>
+      <h3>Kesintisiz Çalışma</h3>
       Otomatik başlatma ve uyku engeli sayesinde terminal hep hazır.
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <h3>🎬 Bekleme Animasyonu</h3>
+      <h3>Bekleme Animasyonu</h3>
       Boş ekran yerine şık bir karşılama sahnesi.
     </td>
     <td align="center" valign="top">
-      <h3>🧭 Adres Çubuğu</h3>
+      <h3>Adres Çubuğu</h3>
       Üst ve adres çubuğunu ihtiyacınıza göre ayarlayın.
     </td>
     <td align="center" valign="top">
-      <h3>🧂 scrypt + Salt</h3>
+      <h3>scrypt + Salt</h3>
       Şifre düz metin yerine güçlü türetme yöntemiyle korunur.
     </td>
   </tr>
@@ -78,14 +77,14 @@ Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede k
 
 ---
 
-## Nerede Parlar?
+## Kullanım Alanları
 
 | Alan | Wexe ile |
 |:--|:--|
-| 🛍️ **Mağaza** | Kasa ve katalog ekranı satışa odaklı kalır |
-| ☕ **Kafe** | Sipariş terminali kurcalanmaya karşı korunur |
-| 📦 **Depo** | Stok paneli vardiya boyunca açık durur |
-| 🏢 **Kurumsal** | Ziyaretçi ve personel terminalleri tek amaca hizmet eder |
+| **Mağaza** | Kasa ve katalog ekranı satışa odaklı kalır |
+| **Kafe** | Sipariş terminali kurcalanmaya karşı korunur |
+| **Depo** | Stok paneli vardiya boyunca açık durur |
+| **Kurumsal** | Ziyaretçi ve personel terminalleri tek amaca hizmet eder |
 
 ---
 
@@ -119,7 +118,7 @@ Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede k
   <tr>
     <td colspan="2" align="center">
       <img src="assets/05-kiosk-calisma.png" alt="Canlı kiosk" width="100%"><br><br>
-      <b>05 · Sahada Wexe</b><br>
+      <b>05 · Canlı Kiosk Oturumu</b><br>
       <sub>Hedef web sistemi, izole terminal modunda</sub>
     </td>
   </tr>
@@ -131,11 +130,11 @@ Kasadaki bilgisayarda açılan oyunlar, depoda kapatılan stok ekranı, kafede k
 
 ```mermaid
 flowchart LR
-    A["🔒 Kilitli Ekran"] -->|"Ctrl + Shift + Q"| B["🔑 Yönetici Girişi"]
-    B -->|"Doğru Şifre"| C["⏱️ İstatistik Ekranı"]
-    C --> D["⚙️ Kurulum Menüsü"]
-    C --> E["🛡️ Sistem Kilitleri"]
-    D & E -->|"Uygula & Kilitle"| F["🚀 Kiosk Oturumu"]
+    A["Kilitli Ekran"] -->|"Ctrl + Shift + Q"| B["Yönetici Girişi"]
+    B -->|"Doğru Şifre"| C["İstatistik Ekranı"]
+    C --> D["Kurulum Menüsü"]
+    C --> E["Sistem Kilitleri"]
+    D & E -->|"Uygula & Kilitle"| F["Kiosk Oturumu"]
     classDef wexe fill:#0f172a,stroke:#60a5fa,color:#ffffff
     class A,B,C,D,E,F wexe
 ```
@@ -153,12 +152,13 @@ flowchart LR
 
 | Yetenek | F11 tam ekran tarayıcı | **Wexe KioskDesk** |
 |:--|:--:|:--:|
-| Tam ekran görünüm | ✅ | ✅ |
-| `Alt+Tab` / `Win` tuşu kilidi | ❌ | ✅ |
-| Şifreli yönetici paneli | ❌ | ✅ |
-| Sağ tık / indirme / `F12` engeli | ❌ | ✅ |
-| Uyku modu engeli | ❌ | ✅ |
-| Çalışma süresi istatistiği | ❌ | ✅ |
+| Tam ekran görünüm | Var | Var |
+| `Ctrl+Alt+Del` engeli | Yok | Var |
+| `Alt+Tab` / `Win` tuşu kilidi | Yok | Var |
+| Şifreli yönetici paneli | Yok | Var |
+| Sağ tık / indirme / `F12` engeli | Yok | Var |
+| Uyku modu engeli | Yok | Var |
+| Çalışma süresi istatistiği | Yok | Var |
 
 ---
 
@@ -171,9 +171,9 @@ flowchart LR
 </details>
 
 <details>
-<summary><b>Ctrl+Alt+Del de engelleniyor mu?</b></summary>
+<summary><b>Ctrl+Alt+Del engelleniyor mu?</b></summary>
 <br>
-Windows bu kombinasyonu güvenlik gereği sıradan uygulamalara bırakmaz. Tam koruma için kiosk kullanıcısını yönetici yetkisi olmayan bir hesapla açın ve Windows ilkeleriyle gerekli kısıtlamaları uygulayın.
+Evet. Wexe KioskDesk, kilit aktifken <code>Ctrl+Alt+Del</code> kombinasyonunu engeller.
 </details>
 
 ---
@@ -184,6 +184,6 @@ Windows bu kombinasyonu güvenlik gereği sıradan uygulamalara bırakmaz. Tam k
 
 **Wexe KioskDesk** · [@EminKY](https://github.com/EminKY) tarafından geliştirildi
 
-⭐ Projeyi beğendiyseniz yıldız vermeyi unutmayın!
+Projeyi faydalı bulduysanız yıldız vererek destek olabilirsiniz.
 
 </div>
